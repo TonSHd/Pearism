@@ -52,8 +52,8 @@ On Windows x64 use a Visual Studio 2022 developer shell with the MSVC C++ tools,
 Pearism derives from Blackwell Pearl Miner and uses the upstream Pearl verifier. [Blackwell Pearl Miner](https://github.com/pushsoftnow/blackwell_pearl_miner) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 # Tested
-This miner is tested on **NVIDIA RTX 5060 Blackwell** on Linux.
-So to those who have the exact same graphic card as me. You shouldn't we worried that it will not work.
+This miner is tested on **NVIDIA RTX 5060 Blackwell** on **Linux**.
+So to those who have the exact same graphic card as me. You shouldn't be worried that it will not work.
 But Still. I cannot confirm.
 
 Overall this miner was still in early release so compatibility issue, random error is expected.
