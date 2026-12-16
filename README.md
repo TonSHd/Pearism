@@ -21,7 +21,23 @@ Pearism's developer fee is **0.5%** including when you connect through a local p
 
 ## HiveOS
 
-Use the `pearism-hiveos` build artifact or run `scripts/package-hiveos.sh` after building on Ubuntu 20.04 and collecting the license bundle The [release workflow](.github/workflows/release-builds.yml) shows how to collect the bundle from that CUDA image. Host the resulting `pearism-<version>.tar.gz` where the worker can fetch it. In the Custom Miner flight sheet, use these settings.
+Use the `pearism-hiveos` build artifact or run `scripts/package-hiveos.sh` after building on Ubuntu 20.04 and collecting the license bundle. Host the installer archive as `pearism-<version>.tar.gz` at a direct URL your rig can download. HiveOS uses that filename to identify the miner. [Release workflow](.github/workflows/release-builds.yml) · [HiveOS custom miner integration](https://github.com/minershive/hiveos-linux/blob/master/hive/miners/custom/README.md)
+
+1. In **Wallets**, add a `PRL` wallet with your Pearl payout address.
+2. In **Flight Sheets**, set **Coin** to `PRL`, choose that wallet, set **Pool** to **Configure in miner**, and select **Custom** under **Miner**.
+3. Open **Setup Miner Config** and enter the settings below. [HiveOS setup guide](https://hiveon.com/knowledge-base/ASIC-Hub/start_custom_miner/)
+
+| Field | Value |
+| --- | --- |
+| Miner name | `pearism` |
+| Installation URL | Direct download URL ending in `pearism-1.0.0.tar.gz` |
+| Hash algorithm | `pearlhash`. If it is unavailable in the dropdown, leave the field blank. Pearism uses PearlHash by default. |
+| Wallet and worker template | `%WAL%.%WORKER_NAME%` |
+| Pool URL | Your Pearl pool URL, for example `stratum+ssl://sg.pearl.herominers.com:1200` for HeroMiners Singapore. [HeroMiners pool guide](https://pearl.herominers.com/how-to-mine-pearl-prl/) |
+| Pass | Leave blank. |
+| Extra config arguments | Optional. For example, `--devices 0,1` selects GPU 0 and GPU 1. |
+
+Save the miner config, create the flight sheet, and apply it to your rig. Check the miner log for accepted shares.
 
 The adapter reads per-GPU stats from port 4067 and maps cards by PCI bus number. [HiveOS custom miner integration](https://github.com/minershive/hiveos-linux/blob/master/hive/miners/custom/README.md)
 
@@ -37,9 +53,9 @@ The adapter reads per-GPU stats from port 4067 and maps cards by PCI bus number.
 Pearism derives from Blackwell Pearl Miner and uses the upstream Pearl verifier. [Blackwell Pearl Miner](https://github.com/pushsoftnow/blackwell_pearl_miner) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 # Security Verification
-[executable](https://www.virustotal.com/gui/file/80ccbadde76fc852305ac531741f27a0967cfa431a503fbd04aff7f85b809b03/detection)
+executable: [executable](https://www.virustotal.com/gui/file/80ccbadde76fc852305ac531741f27a0967cfa431a503fbd04aff7f85b809b03/detection)
 
-[archive: Linux](https://www.virustotal.com/gui/file/f9f793fce84135262dc7b352de291308092ca6e6b2a022f452b2e4810747de62/detection)
+linux archive: [linuxarchive](https://www.virustotal.com/gui/file/f9f793fce84135262dc7b352de291308092ca6e6b2a022f452b2e4810747de62/detection)
 
 VirusTotal scan results:
 Executable: 0 detections
