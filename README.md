@@ -10,8 +10,6 @@ Pearism mines PearlHash on NVIDIA Blackwell GPUs with compute capability 12.0. I
 ./pearism --pool stratum+ssl://sg.pearl.herominers.com:1200 --wallet PRL_ADDRESS
 ```
 
-On Windows, run the same command with `.\pearism.exe` (Though im not sure if WINDOWS will work.)
-
 FLAGS:
 - "--device 0,2" This will choose a specific cards to mine!
 - "--worker WORKERNAME" This will give name to your gpu worker(Sometimes it doesn't work)
@@ -46,8 +44,7 @@ cargo test --release --locked
 ```
 
 We used --locked to lock the requirements so it will not break if one of the deps updates.
-
-On Windows x64 use a Visual Studio 2022 developer shell with the MSVC C++ tools, the Rust MSVC toolchain, and CUDA Toolkit. The same commands produce `target\release\pearism.exe`. The [release build workflow](.github/workflows/release-builds.yml) targets Ubuntu 20.04 with glibc 2.31 or newer for its Linux and HiveOS archive.
+The [release build workflow](.github/workflows/release-builds.yml) targets Ubuntu 20.04 with glibc 2.31 or newer for its Linux and HiveOS archive.
 
 Pearism derives from Blackwell Pearl Miner and uses the upstream Pearl verifier. [Blackwell Pearl Miner](https://github.com/pushsoftnow/blackwell_pearl_miner) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
