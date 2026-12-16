@@ -1,6 +1,7 @@
 # Pearism
 
-Pearism mines PearlHash on NVIDIA Blackwell GPUs with compute capability 12.0. Install a compatible NVIDIA driver, then extract the Linux release package or the Windows x64 archive. [Release builds](.github/workflows/release-builds.yml)
+Pearism mines PearlHash on NVIDIA Blackwell GPUs with compute capability 12.0. Install a compatible NVIDIA driver, then extract the Linux release package [Release builds](.github/workflows/release-builds.yml)
+**Pearism is NVIDIA only**
 
 ![Pearism terminal dashboard with mining stats. a share log, and Mochi! in the top-right corner](PearismUse.png)
 
