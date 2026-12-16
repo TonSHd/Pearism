@@ -48,6 +48,18 @@ The [release build workflow](.github/workflows/release-builds.yml) targets Ubunt
 
 Pearism derives from Blackwell Pearl Miner and uses the upstream Pearl verifier. [Blackwell Pearl Miner](https://github.com/pushsoftnow/blackwell_pearl_miner) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
+# Security Verification
+[executable](https://www.virustotal.com/gui/file/80ccbadde76fc852305ac531741f27a0967cfa431a503fbd04aff7f85b809b03/detection)
+
+[archive: Linux](https://www.virustotal.com/gui/file/f9f793fce84135262dc7b352de291308092ca6e6b2a022f452b2e4810747de62/detection)
+
+VirusTotal scan results:
+Executable: 0 detections
+Release archive: 1 detection (Kaspersky).
+Detection name: HEUR:Trojan.Script.Miner.gen
+**Pearism is intentionally designed for cryptocurrency mining. This program was made to mine so this detection was expected. Keep in mind that Kaspersky is not wrong. It correctly identified the intended mining functionality.**
+
+
 # Tested
 This miner is tested on **NVIDIA RTX 5060 Blackwell** on **Linux**.
 So to those who have the exact same graphic card as me. You shouldn't be worried that it will not work.
