@@ -10,13 +10,22 @@ Pearism mines PearlHash on NVIDIA Blackwell GPUs with compute capability 12.0. I
 ```sh
 ./pearism --pool stratum+ssl://sg.pearl.herominers.com:1200 --wallet PRL_ADDRESS
 ```
+For Kryptex
+```sh
+./pearism --pool stratum+ssl://prl.kryptex.network:8048 --wallet PRL_ADDRESS --worker Rig01
+```
+On Kryptex account
+```
+./pearism --pool stratum+ssl://prl.kryptex.network:8048 --wallet YOUR_KRYPTEX_USERNAME --worker Rig01
+```
 
 FLAGS:
 - "--devices 0,2" This will choose a specific cards to mine!
 - "--worker WORKERNAME" This will give name to your gpu worker(Sometimes it doesn't work)
+- "--difficulty {diff}" For example: --difficulty 4194304 will set the difficulty to 4194304 **(For Kryptex)**
 
 KNOWN PROBLEM:
---worker doesn't work when mining on kryptex account but gladly kryptex defaults it to "worker"
+--worker might not work when mining on Kryptex account but gladly Kryptex defaults the worker name to "worker" so it still works
 
 Pearism's developer fee is **0.5%** including when you connect through a local pool or proxy. Pearism schedules 36 seconds every 120 minutes with a randomized first slice. Your pool stays connected while the fee pool is active!
 
