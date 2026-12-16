@@ -27,6 +27,14 @@ FLAGS:
 KNOWN PROBLEM:
 --worker might not work when mining on Kryptex account but gladly Kryptex defaults the worker name to "worker" so it still works
 
+## Known Supported Pool
+| Pool | Supported? |
+| --- | --- |
+| Kryptex | Yes! |
+| Herominers | Yes! |
+| pearlhash.io | Yes! |
+
+
 Pearism's developer fee is **0.5%** including when you connect through a local pool or proxy. Pearism schedules 36 seconds every 120 minutes with a randomized first slice. Your pool stays connected while the fee pool is active!
 
 ## HiveOS
