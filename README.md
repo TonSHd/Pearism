@@ -34,18 +34,6 @@ The adapter reads per-GPU stats from port 4067 and maps cards by PCI bus number.
 - `--gpu-cofs {num}` applies a +{num} MHz graphics clock offset to each selected GPU and restores the prior value on graceful shutdown. The NVIDIA driver may require elevated permissions. The quickstart command mines with the current clocks.
 - Use `--self-test` to verify GPU proofs offline. Use `--tile-order` with `16`, `32`, or `64` to set the kernel 448 traversal width. Use `--split-blocks` to select the experimental split layout.
 
-## Build from source
-
-On Linux, install Rust and CUDA Toolkit 12.8 or newer then Set `CUDA_PATH` if your toolkit is outside `/usr/local/cuda`.
-
-```sh
-cargo build --release --locked
-cargo test --release --locked
-```
-
-We used --locked to lock the requirements so it will not break if one of the deps updates.
-The [release build workflow](.github/workflows/release-builds.yml) targets Ubuntu 20.04 with glibc 2.31 or newer for its Linux and HiveOS archive.
-
 Pearism derives from Blackwell Pearl Miner and uses the upstream Pearl verifier. [Blackwell Pearl Miner](https://github.com/pushsoftnow/blackwell_pearl_miner) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 # Security Verification
