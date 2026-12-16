@@ -11,7 +11,7 @@ Pearism mines PearlHash on NVIDIA Blackwell GPUs with compute capability 12.0. I
 ```
 
 FLAGS:
-- "--device 0,2" This will choose a specific cards to mine!
+- "--devices 0,2" This will choose a specific cards to mine!
 - "--worker WORKERNAME" This will give name to your gpu worker(Sometimes it doesn't work)
 
 KNOWN PROBLEM:
@@ -30,7 +30,7 @@ Use the `pearism-hiveos` build artifact or run `scripts/package-hiveos.sh` after
 | Field | Value |
 | --- | --- |
 | Miner name | `pearism` |
-| Installation URL | Direct download URL ending in `pearism-1.0.0.tar.gz` |
+| Installation URL | Direct download URL ending in `pearism-<version>.tar.gz` |
 | Hash algorithm | `pearlhash`. If it is unavailable in the dropdown, leave the field blank. Pearism uses PearlHash by default. |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | Your Pearl pool URL, for example `stratum+ssl://sg.pearl.herominers.com:1200` for HeroMiners Singapore. [HeroMiners pool guide](https://pearl.herominers.com/how-to-mine-pearl-prl/) |
@@ -58,10 +58,10 @@ executable: [executable](https://www.virustotal.com/gui/file/80ccbadde76fc852305
 linux archive: [linuxarchive](https://www.virustotal.com/gui/file/f9f793fce84135262dc7b352de291308092ca6e6b2a022f452b2e4810747de62/detection)
 
 VirusTotal scan results:
-Executable: 0 detections
-Release archive: 1 detection (Kaspersky).
-Detection name: HEUR:Trojan.Script.Miner.gen
-**Pearism is intentionally designed for cryptocurrency mining. This program was made to mine so this detection was expected. Keep in mind that Kaspersky is not wrong. It correctly identified the intended mining functionality.**
+- Executable: 0 detections
+- Release archive: 1 detection (Kaspersky).
+- Detection name: HEUR:Trojan.Script.Miner.gen
+- **Pearism is intentionally designed for cryptocurrency mining. This program was made to mine so this detection was expected. Keep in mind that Kaspersky is not wrong. It correctly identified the intended mining functionality.**
 
 
 ## Tested Hardware
