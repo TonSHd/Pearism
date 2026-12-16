@@ -60,9 +60,20 @@ Detection name: HEUR:Trojan.Script.Miner.gen
 **Pearism is intentionally designed for cryptocurrency mining. This program was made to mine so this detection was expected. Keep in mind that Kaspersky is not wrong. It correctly identified the intended mining functionality.**
 
 
-# Tested
-This miner is tested on **NVIDIA RTX 5060 Blackwell** on **Linux**.
-So to those who have the exact same graphic card as me. You shouldn't be worried that it will not work.
-But Still. I cannot confirm.
+## Tested Hardware
 
-Overall this miner was still in early release so compatibility issue, random error is expected.
+Pearism has been tested on the following configuration:
+
+- **GPU:** NVIDIA GeForce RTX 5060 (Blackwell)
+- **Operating system:** Linux
+- **Compute capability:** 12.0
+
+Other compatible GPUs may work but have not yet been verified.
+
+Pearism is currently in early beta. Compatibility issues, unexpected errors, and performance variations may occur. Please report any issues through GitHub Issues.
+
+## License
+
+Pearism is distributed under the ISC license as precompiled binaries. The source repository remains private.
+
+Third-party components retain their respective licenses. See `LICENSE` and `THIRD_PARTY_NOTICES.md` for details.
