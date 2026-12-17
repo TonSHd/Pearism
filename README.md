@@ -91,6 +91,7 @@ Pearism has been tested on the following configuration:
 - **Compute capability:** 12.0
 
 Other compatible GPUs may work but have not yet been verified.
+That's why i need help from you guys to test this miner on other 50-series card to make sure that Pearism works on every 50-series card ^^
 
 Pearism is currently in early beta. Compatibility issues, unexpected errors, and performance variations may occur. Please report any issues through GitHub Issues.
 
